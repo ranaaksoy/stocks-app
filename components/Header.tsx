@@ -3,7 +3,7 @@ import Link from 'next/link'
 import NavItems from '@/components/NavItems'
 import UserDropdown from '@/components/UserDropdown'
 
-const header = () => {
+const Header = ({user}: { user: User }) => {
   return (
     <header className="sticky top-0 header">
       <div className="container header-wrapper">
@@ -13,10 +13,10 @@ const header = () => {
         <nav className="hidden sm:block">
           <NavItems />
         </nav>
-        <UserDropdown />
+        <UserDropdown user={user} />
       </div>
     </header>
   )
 }
 
-export default header
+export default Header
