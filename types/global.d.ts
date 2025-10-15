@@ -164,6 +164,11 @@ declare global {
         image?: string;
     };
 
+    type UserForNewsEmail = {
+        email: string;
+        name: string;
+    };
+
     type WatchlistNewsProps = {
         news?: MarketNewsArticle[];
     };
